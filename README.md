@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <code>[ npm start — another app nobody asked for. ]</code>
+  <code>[ npm start — building full-stack apps that ship. ]</code>
 </p>
 
 <p align="center">
@@ -83,11 +83,13 @@ Most of the work is role-based systems, management portals, and responsive inter
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [TaskForge](https://github.com/Salar11111/TaskForge) | Production-grade task manager with secure auth, RBAC, tests, and CI | Next.js, TypeScript, Prisma |
 | [Task Master](https://github.com/Salar11111/TODO-MernStack) | Task app with auth, a dashboard, a calendar, and a Kanban board | MongoDB, Express, React, Node.js |
 | [Harbor School](https://github.com/Salar11111/SMS-01-) | School system for admins, teachers, students, and parents | Next.js, TypeScript |
 | [Meridian Health](https://github.com/Salar11111/HMS-01) | Multi-role hospital portal | Next.js, TypeScript, Prisma |
 | [LabNex Practice](https://github.com/Salar11111/LabNex-Practice) | Lab workflow for patients, orders, samples, and results | Next.js, Prisma, Tailwind CSS |
 | [Chronos Watches](https://github.com/Salar11111/Chronos-Watches) | Luxury watch landing page with tests and a tight bundle budget | Vite, TypeScript |
+| [CodeAlpha Tasks](https://github.com/Salar11111/codealpha_tasks) | Internship track: project management, e-commerce, and social apps | React, Node.js, MongoDB |
 
 ## GitHub
 
