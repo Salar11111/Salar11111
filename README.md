@@ -5,7 +5,7 @@
 <h2 align="center">Abubakar Salar</h2>
 
 <p align="center">
-  MERN Stack Developer · Web Designer · Freelancer
+  Full Stack Developer · Web Designer · Freelancer
   <br>
   Gujrat, Pakistan
 </p>
