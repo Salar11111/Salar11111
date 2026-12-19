@@ -2,7 +2,7 @@
   <img src="banner.gif" alt="Rainy neon street at night" width="100%">
 </p>
 
-<h2 align="center">Abubakar Salar</h2>
+<h2 align="center">M.Abu Bakar Salar</h2>
 
 <p align="center">
   Full Stack Developer · Web Designer · Freelancer
